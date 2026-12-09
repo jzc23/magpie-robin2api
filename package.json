@@ -1,0 +1,48 @@
+{
+  "name": "magpie-robin2api",
+  "version": "1.0.0",
+  "description": "Robin2API packaged as a Magpie & OpenCode provider plugin — Google Gemini (Robin) HTTP/2 gRPC provider with OAuth PKCE (Desktop & Web), live quota windows, tool calling, multimodal images, and prefix continuation cache",
+  "homepage": "https://github.com/jzc23/magpie-robin2api#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jzc23/magpie-robin2api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jzc23/magpie-robin2api/issues"
+  },
+  "type": "module",
+  "main": "./opencode.mjs",
+  "exports": {
+    ".": "./opencode2.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "opencode.mjs",
+    "opencode2.mjs",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test"
+  },
+  "magpie": {
+    "name": "Gemini (Robin / Robin2API)",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjNDI4NUY0Ii8+PHN0b3Agb2Zmc2V0PSI1MCUiIHN0b3AtY29sb3I9IiM5QjcyQ0IiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNEMTY1NzAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI2cpIiBkPSJNMzIgNEMzNS4yIDIwLjQgNDMuNiAyOC44IDYwIDMyQzQzLjYgMzUuMiAzNS4yIDQzLjYgMzIgNjBDMjguOCA0My42IDIwLjQgMzUuMiA0IDMyQzIwLjQgMjguOCAyOC44IDIwLjQgMzIgNFoiLz48L3N2Zz4=",
+    "summary": {
+      "en": "Google Gemini (Robin) provider ported from Robin2API: HTTP/2 gRPC, Desktop & Web OAuth PKCE, live quotas, tool calling, images, and prefix cache.",
+      "zh": "基于 Robin2API 移植的 Google Gemini (Robin) 插件：原生 HTTP/2 gRPC、支持桌面端与 Web 端 Google OAuth 登录、实时配额、工具调用、多模态图片与前缀缓存。"
+    },
+    "maxConcurrency": 2
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "robin2api",
+    "gemini",
+    "google"
+  ],
+  "license": "MIT"
+}
